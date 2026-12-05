@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr. Maya's Games for Access to Computers</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #101c2e; color: #ffffff; font-family: Tahoma, Verdana, Arial, sans-serif; font-size: 20px; line-height: 1.5; }
+  main { width: 100%; max-width: 900px; margin: 0 auto; padding: 24px 20px 48px; text-align: center; }
+  h1 { font-size: 44px; line-height: 1.15; margin: 12px 0 8px; color: #ffd23f; }
+  h2 { font-size: 30px; margin: 0 0 10px; }
+  p { margin: 8px 0 16px; }
+  .tag { display: inline-block; background: #1b4d4a; color: #ffffff; font-weight: bold; padding: 6px 16px; border-radius: 999px; font-size: 18px; }
+  .milo { width: 180px; height: 180px; margin: 8px auto 0; display: block; }
+  .cards { display: grid; grid-template-columns: 1fr; gap: 24px; margin-top: 28px; }
+  @media (min-width: 640px) { .cards { grid-template-columns: 1fr 1fr; } }
+  .card { display: block; text-decoration: none; border-radius: 20px; padding: 28px 22px 32px; border: 4px solid #ffffff; }
+  .card:hover, .card:focus { outline: 4px solid #ffd23f; outline-offset: 4px; }
+  .card-spin { background: #ff9f1c; color: #1a1a1a; }
+  .card-memory { background: #2ec4b6; color: #1a1a1a; }
+  .card p { color: #1a1a1a; font-size: 20px; }
+  .card .big { font-size: 26px; font-weight: bold; }
+  .card .emoji { font-size: 56px; line-height: 1; display: block; margin-bottom: 12px; }
+  .card .play { display: inline-block; margin-top: 10px; background: #1a1a1a; color: #ffffff; font-size: 24px; font-weight: bold; padding: 12px 28px; border-radius: 999px; }
+  .note { margin-top: 32px; background: #1b4d4a; border-radius: 16px; padding: 20px; font-size: 19px; }
+  .note strong { color: #ffd23f; }
+  footer { margin-top: 24px; font-size: 17px; color: #d9e2ec; }
+</style>
+</head>
+<body>
+<main>
+  <span class="tag">Dr. Maya's &middot; Access to Computers</span>
+  <!-- Milo the mouse, waving hello, with tortoiseshell glasses -->
+  <svg class="milo" viewBox="0 0 200 200" role="img" aria-label="Milo the mouse waving hello">
+    <circle cx="62" cy="52" r="26" fill="#b8b0a8"/><circle cx="62" cy="52" r="14" fill="#f2c9d4"/>
+    <circle cx="138" cy="52" r="26" fill="#b8b0a8"/><circle cx="138" cy="52" r="14" fill="#f2c9d4"/>
+    <ellipse cx="100" cy="118" rx="58" ry="62" fill="#d8d2cc"/>
+    <ellipse cx="100" cy="150" rx="38" ry="30" fill="#efe9e4"/>
+    <circle cx="82" cy="102" r="14" fill="none" stroke="#8a5a2b" stroke-width="4"/>
+    <circle cx="118" cy="102" r="14" fill="none" stroke="#8a5a2b" stroke-width="4"/>
+    <line x1="96" y1="102" x2="104" y2="102" stroke="#8a5a2b" stroke-width="4"/>
+    <circle cx="82" cy="102" r="4" fill="#1a1a1a"/><circle cx="118" cy="102" r="4" fill="#1a1a1a"/>
+    <ellipse cx="100" cy="122" rx="6" ry="5" fill="#e58aa0"/>
+    <path d="M88 134 Q100 144 112 134" fill="none" stroke="#1a1a1a" stroke-width="4" stroke-linecap="round"/>
+    <path d="M48 150 Q28 128 38 108" fill="none" stroke="#d8d2cc" stroke-width="14" stroke-linecap="round"/>
+    <circle cx="40" cy="104" r="8" fill="#d8d2cc"/>
+  </svg>
+  <h1>Dr. Maya's Games</h1>
+  <p><strong>For Access to Computers</strong><br>Pick a game. Play together in class.</p>
+
+  <div class="cards">
+    <a class="card card-spin" href="spin-the-wheel-shortcuts-and-tools-game.html">
+      <span class="emoji" aria-hidden="true">&#127920;</span>
+      <h2>Spin the Wheel</h2>
+      <p class="big">Dr. Maya's Spin the Wheel<br>for Access to Computers</p>
+      <p>Spin the wheel. Answer a question about a shortcut or a tool. Collect all 12 tools.</p>
+      <span class="play">Play Spin the Wheel</span>
+    </a>
+    <a class="card card-memory" href="memory-match-shortcuts-and-tools-game.html">
+      <span class="emoji" aria-hidden="true">&#127924;</span>
+      <h2>Memory Match</h2>
+      <p class="big">Dr. Maya's Memory Match<br>for Access to Computers</p>
+      <p>Tap two cards. Match each tool with what it does, or with its shortcut.</p>
+      <span class="play">Play Memory Match</span>
+    </a>
+  </div>
+
+  <div class="note">
+    <strong>Milo says:</strong> Both games use the same 12 tools: Copy, Paste, Cut, Win+H voice typing, Caps Lock, Magnifier, Dark Mode, Mouse Size, Immersive Reader, Right Click, Google Drive, and Gmail. No sign-in. No typing needed. Take turns, and have fun.
+  </div>
+  <footer>Access to Computers &middot; Ventura College &middot; Dr. Maya</footer>
+</main>
+</body>
+</html>
